@@ -13,3 +13,7 @@ f3 = start aimtrainer test (hover over first target first)
 f2 = change target colour (hover over target and press f2)
 f4 = reactiontime test (press this BEFORE starting the test, it does it automatically)
 esc = emergency stop / reload script
+--------------------
+LOL
+--------------------
+for some reason you can go however far you want in the sequence memory game, but you can stop it whenever. make sure that you f1 in the CENTER of the top left and bottom right square
