@@ -1,7 +1,7 @@
 # ahk-benchmarkbot
 NEEDS OCR.AHK TO WORK!!!!1!!1!1! basically reactiontime, typingtest, sequence memory and aim trainer bot that beats 99.95-100% of plrs
 ---------------------
-keybinds
+keybinds (f10 is useless btw, idk why i put it there???)
 ---------------------
 f6 = draw box where to do typing (top-left, then bottom-right)
 ctrl + arrow keys = adjust typing box height and width
